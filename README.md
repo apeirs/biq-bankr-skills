@@ -150,10 +150,10 @@ events, the preflight verdict rules, v1 and v2 quote parsing, the library copies
 
 [`0x3fc54a98…6189e`](https://basescan.org/tx/0x3fc54a98c6f2cd73d14159c079f6e0ec5b29b335de0f5468b3bc77c52666189e):
 0.01 USDC on Base from the author's wallet to Blockchain IQ for `/brief`, made by `brief.py` on 2026-12-01.
-The same calls were then repeated from a fresh clone following this README: `/brief`
-[`0xebe0bce7…ffd59`](https://basescan.org/tx/0xebe0bce7b17c632855dcdfe9c294ea31575c8ff9d2c61501de467d8d335ffd59),
-`/event-risk` [`0x295d7bcf…15fc1`](https://basescan.org/tx/0x295d7bcf2713561807d58fa6e1d489866cc1f854556f48585906a76766915fc1),
-`/x402-seller-history` [`0xc7075bb3…91cb0`](https://basescan.org/tx/0xc7075bb3fec712085cb64ad68b68a77a114bebfbf65395a9f64163f0fe891cb0).
+Then, from a fresh clone following this README: `/brief`
+[`0xebe0bce7…ffd59`](https://basescan.org/tx/0xebe0bce7b17c632855dcdfe9c294ea31575c8ff9d2c61501de467d8d335ffd59)
+and `/x402-seller-history` [`0xc7075bb3…91cb0`](https://basescan.org/tx/0xc7075bb3fec712085cb64ad68b68a77a114bebfbf65395a9f64163f0fe891cb0).
+The trade gate's `/event-risk` call: [`0x295d7bcf…15fc1`](https://basescan.org/tx/0x295d7bcf2713561807d58fa6e1d489866cc1f854556f48585906a76766915fc1).
 
 ## Credits and licence
 
