@@ -67,10 +67,11 @@ python biq-trade-gate/scripts/gate.py --hours 6        # $0.05
 python biq-x402-preflight/scripts/preflight.py https://www.blockchainiq.co/api/x402/v1/brief   # $0.05
 # Quote from https://www.blockchainiq.co/api/x402/v1/brief (x402 v2):
 #   exact eip155:8453 $0.01 [USDC (Base)] -> 0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e
-#   ...
+#   exact solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp $0.01 [USDC (Solana)] -> 473o2o4QaubXvvAFr9jikTCEirA6xhpzMSBxJpbTocLf
+#   exact eip155:137 $0.01 [USDC (Polygon)] -> 0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e
 # Payee 0x617dA9383fbA67e86137BC4924b8b7E400fB7C9e on eip155:8453
 # PASS: grade A, score 100, rank 6, 7-day uptime 94%, 30 day(s) of history
-#   note: grade changes in the last 7 days: A->B on 2026-11-27, B->A on 2026-11-28, ...
+#   note: grade changes in the last 7 days: A->B on 2026-11-27, B->A on 2026-11-28, A->B on 2026-11-29, B->A on 2026-11-30
 ```
 
 Every script takes `--quote` (free, nothing signed) and `--json` (machine-readable output with the
@@ -149,6 +150,10 @@ events, the preflight verdict rules, v1 and v2 quote parsing, the library copies
 
 [`0x3fc54a98…6189e`](https://basescan.org/tx/0x3fc54a98c6f2cd73d14159c079f6e0ec5b29b335de0f5468b3bc77c52666189e):
 0.01 USDC on Base from the author's wallet to Blockchain IQ for `/brief`, made by `brief.py` on 2026-12-01.
+The same calls were then repeated from a fresh clone following this README: `/brief`
+[`0xebe0bce7…ffd59`](https://basescan.org/tx/0xebe0bce7b17c632855dcdfe9c294ea31575c8ff9d2c61501de467d8d335ffd59),
+`/event-risk` [`0x295d7bcf…15fc1`](https://basescan.org/tx/0x295d7bcf2713561807d58fa6e1d489866cc1f854556f48585906a76766915fc1),
+`/x402-seller-history` [`0xc7075bb3…91cb0`](https://basescan.org/tx/0xc7075bb3fec712085cb64ad68b68a77a114bebfbf65395a9f64163f0fe891cb0).
 
 ## Credits and licence
 
