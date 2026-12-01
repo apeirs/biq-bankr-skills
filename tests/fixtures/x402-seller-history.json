@@ -1,0 +1,84 @@
+{
+ "source": "Blockchain IQ",
+ "disclaimer": "Market data and analysis, not investment advice.",
+ "terms": "https://www.blockchainiq.co/terms",
+ "count": 2,
+ "data": {
+  "payTo": "0x617da9383fba67e86137bc4924b8b7e400fb7c9e",
+  "network": "eip155:8453",
+  "isTestnet": false,
+  "requestedDays": 30,
+  "from": "2026-11-14",
+  "to": "2026-11-15",
+  "firstSeenDay": "2026-10-20",
+  "days": [
+   {
+    "day": "2026-11-14",
+    "rank": 480,
+    "grade": "B",
+    "score": 88.5,
+    "resources": 26,
+    "probed": 26,
+    "valid402Share": 0.885,
+    "uptime7d": 0.92,
+    "v2": 26,
+    "hosts": 1
+   },
+   {
+    "day": "2026-11-15",
+    "rank": 412,
+    "grade": "A",
+    "score": 91,
+    "resources": 26,
+    "probed": 26,
+    "valid402Share": 0.923,
+    "uptime7d": 0.93,
+    "v2": 26,
+    "hosts": 1
+   }
+  ],
+  "summary": {
+   "daysReturned": 2,
+   "latest": {
+    "day": "2026-11-15",
+    "rank": 412,
+    "grade": "A",
+    "score": 91
+   },
+   "bestScore": 91,
+   "worstScore": 88.5,
+   "gradeChanges": [
+    {
+     "day": "2026-11-15",
+     "from": "B",
+     "to": "A"
+    }
+   ]
+  },
+  "methodology": "Daily rows of the Blockchain IQ x402 Conformance Index (methodology v1): one unauthenticated probe of each listed URL, never a payment; score 0-100 and grade A-F per seller wallet and network; rank among mainnet sellers; days with no row mean the wallet was not listed that day.",
+  "attribution": {
+   "required": "Data: x402-list.com (CC BY 4.0)",
+   "sources": [
+    {
+     "id": "x402-list",
+     "name": "x402-list.com",
+     "url": "https://x402-list.com",
+     "note": "Independent x402 directory, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Its service data is copied daily and reformatted; the grades and ranks here are computed by Blockchain IQ, not by x402-list.com."
+    },
+    {
+     "id": "cdp-discovery",
+     "name": "Coinbase CDP x402 discovery (Bazaar)",
+     "url": "https://docs.cdp.coinbase.com/x402/buyer/discover-services",
+     "note": "Listed resources, payTo addresses and the 30-day call and unique-payer counts."
+    },
+    {
+     "id": "probe",
+     "name": "Blockchain IQ daily probe",
+     "url": "https://www.blockchainiq.co/x402/index",
+     "note": "An unpaid request to every listed resource, scored by methodology v1."
+    }
+   ],
+   "note": "A conformance grade describes how a listed endpoint answered the x402 handshake on the probe day. It is not a rating of the seller, its data or its safety, and it is not investment advice."
+  }
+ }
+}

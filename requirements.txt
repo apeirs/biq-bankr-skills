@@ -1,0 +1,2 @@
+eth-account>=0.13,<0.15
+tzdata; sys_platform == "win32"

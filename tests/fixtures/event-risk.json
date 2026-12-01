@@ -1,0 +1,25 @@
+{
+ "source": "Blockchain IQ",
+ "disclaimer": "Market data and analysis, not investment advice.",
+ "terms": "https://www.blockchainiq.co/terms",
+ "count": 1,
+ "data": {
+  "from": "2026-10-10",
+  "days": 7,
+  "events": [
+   {
+    "id": "fred:10:2026-10-14",
+    "date": "2026-10-14",
+    "time": "08:30",
+    "category": "Macro",
+    "region": "US",
+    "title": "Consumer Price Index (CPI)",
+    "importance": 3,
+    "firm": true,
+    "source": "FRED",
+    "sourceUrl": "https://fred.stlouisfed.org/releases/calendar"
+   }
+  ],
+  "highImportance": 1
+ }
+}
